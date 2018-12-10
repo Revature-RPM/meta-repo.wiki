@@ -7,13 +7,13 @@ Serves as a REST-ful server-tier connection to the client-tier and the persisten
 
 # Services
 
-[Eureka-service](https://github.com/1810-oct08-java-usf/eureka-service) - Eureka (service registry) for the MSE supporting RPM
+[Eureka-service](https://github.com/1810-oct08-java-usf/eureka-service/wiki/Eureka-service) - Eureka (service registry) for the MSE supporting RPM
 
-[Zuul-service](https://github.com/1810-oct08-java-usf/zuul-service) - Zuul (gateway service) for the MSE supporting RPM
+[Zuul-service](https://github.com/1810-oct08-java-usf/zuul-service/wiki/Zuul-service) - Zuul (gateway service) for the MSE supporting RPM
 
-[Auth-service](https://github.com/1810-oct08-java-usf/auth-service) - Authentication microservice for the MSE supporting RPM
+[Auth-service](https://github.com/1810-oct08-java-usf/auth-service/wiki/Auth-service) - Authentication microservice for the MSE supporting RPM
 
-[Project-service](https://github.com/1810-oct08-java-usf/project-service) - Project microservice for the MSE supporting RPM
+[Project-service](https://github.com/1810-oct08-java-usf/project-service/wiki/Project-service) - Project microservice for the MSE supporting RPM
 
 # Central Repository
 
