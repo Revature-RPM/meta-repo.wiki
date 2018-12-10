@@ -17,4 +17,4 @@ Serves as a REST-ful server-tier connection to the client-tier and the persisten
 
 # Central Repository
 
-[Configuration-repo](https://github.com/1810-oct08-java-usf/configuration-repo) - holds all microservice configuration files.
+[Configuration-repo](https://github.com/1810-oct08-java-usf/configuration-repo/wiki) - holds all microservice configuration files.
