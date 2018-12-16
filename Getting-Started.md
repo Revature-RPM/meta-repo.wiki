@@ -32,7 +32,7 @@ In order to run services within the MSE locally, you will need to comment out th
 
 # Environment Variables
 
-If you choose to deploy services locally you will need to set up some system environment variables in order to successfully deploy the `auth-service`, `project-service`, and `zuul-service`. The value for **RPM_JWT_SECRET** is leveraged by both the `auth-service` and `zuul-service`. The value provided here is __NOT__ the value in the development environment. This means that JWTs obtained from a locally deployed service will not be valid when communicating with the deployed MSE.
+If you choose to deploy services locally you will need to set up some system environment variables in order to successfully deploy the `auth-service`, `project-service`, and `zuul-service`. The value for **RPM_JWT_SECRET** is leveraged by both the `auth-service` and `zuul-service`. The value provided here is _NOT_ the value in the development environment. This means that JWTs obtained from a locally deployed service will not be valid when communicating with the deployed MSE.
 
 **RPM_JWT_SECRET**: local-deploy
 
