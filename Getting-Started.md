@@ -28,4 +28,4 @@ There are two options for running this MSE:
 
 The simpler of these two is the first option, which requires only that you pull the repositories down, checkout the `dev` branch and run the `project-service` and `auth-service`. 
 
-In order to run services within the MSE locally, you will need to comment out the `bootstrap.yml` files for all of the services you want to run locally. Then create an `application.yml` which configures the application in what ever way you wish.
+In order to run services within the MSE locally, you will need to comment out the `bootstrap.yml` files for all of the services you want to run locally. Then create an `application.yml` which configures the application in what ever way you wish. You may choose to use the configuration files found within the [configuration-repo](https://github.com/Revature-RPM/configuration-repo) as a template.
