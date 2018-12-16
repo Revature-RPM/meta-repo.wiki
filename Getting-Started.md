@@ -22,8 +22,10 @@ There are two options for running this MSE:
 
 1) Run only the business microservices (`project-service` and `auth-service`) and have them fetch their configuration from the deployed configuration service, which will have them become additional nodes with the deployed MSE for the development environment.
 
-2) Run all services locally.
+2) Run the business microservices and the gateway service locally, while registering with the deployed discovery service.
+
+3) Run all services locally.
 
 The simpler of these two is the first option, which requires only that you pull the repositories down, checkout the `dev` branch and run the `project-service` and `auth-service`. 
 
-In order to run services within the MSE locally, you will need to comment out the `bootstrap.yml` files for all of the services you want to run locally. 
+In order to run services within the MSE locally, you will need to comment out the `bootstrap.yml` files for all of the services you want to run locally. Then create an `application.yml` which configures the application in what ever way you wish.
