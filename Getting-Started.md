@@ -29,3 +29,13 @@ There are a few options for running this MSE:
 The simpler of these two is the first option, which requires only that you pull the repositories down, checkout the `dev` branch and run the `project-service` and `auth-service`. 
 
 In order to run services within the MSE locally, you will need to comment out the `bootstrap.yml` files for all of the services you want to run locally. Then create an `application.yml` which configures the application in what ever way you wish. You may choose to use the configuration files found within the [configuration-repo](https://github.com/Revature-RPM/configuration-repo) as a template.
+
+# Environment Variables
+
+If you choose to deploy services locally you will need to set up some system environment variables in order to successfully deploy the `auth-service`, `project-service`, and `zuul-service`. The value for **RPM_JWT_SECRET** is leveraged by both the `auth-service` and `zuul-service`. The value provided here is __NOT__ the value in the development environment. This means that JWTs obtained from a locally deployed service will not be valid when communicating with the deployed MSE.
+
+**RPM_JWT_SECRET**: local-deploy
+
+**RPM_AWS_ACCESS_KEY**: See your trainer for this value
+
+**RPM_AWS_SECRET_ACCESS_KEY**: See your trainer for this value
