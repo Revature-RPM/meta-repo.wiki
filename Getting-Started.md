@@ -10,7 +10,9 @@ For information on `meta`, visit the [NPM website](https://www.npmjs.com/package
 
 2) Navigate into the cloned `meta-repo` folder and execute the `meta` command: `meta git update`. This will clone all of the repositories specified within the `.meta` file into the current directory.
 
-After following these steps, you will see that you have all of the RPM microservice repositories within the current directory. From the `meta-repo` directory you can execute meta commands, in order to execute the same Git command across all of the repositories.
+3) Execute this command in every all service directories (does not work as a `meta` command): `git update-index --assume-unchanged src/main/resources/bootstrap.yml`. This will allow you to make changes to the `bootstrap.yml` (for the purpose of running services locally), without having to worry about accidentally committing the commented out file. The `config-service` directory, will not need this command.
+
+After following these steps, you will see that you have all of the RPM microservice repositories within the current directory. From the `meta-repo` directory you can execute meta commands, in order to execute the same Git command across all of the repositories. Useful commands include: `meta git checkout <branch-name>` and `meta git pull`.
 
 Avoid using commands like `meta git add`, `meta git commit`, or `meta git push` as it is rarely in accordance with good Gitflow practices to have multiple commits you'd like to make all at once across multiple repositories within a single MSE.
 
@@ -23,3 +25,5 @@ There are two options for running this MSE:
 2) Run all services locally.
 
 The simpler of these two is the first option, which requires only that you pull the repositories down, checkout the `dev` branch and run the `project-service` and `auth-service`. 
+
+In order to run services within the MSE locally, you will need to comment out the `bootstrap.yml` files for all of the services you want to run locally. 
