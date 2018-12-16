@@ -18,7 +18,7 @@ Avoid using commands like `meta git add`, `meta git commit`, or `meta git push` 
 
 # Options on running the MSE
 
-There are two options for running this MSE:
+There are a few options for running this MSE:
 
 1) Run only the business microservices (`project-service` and `auth-service`) and have them fetch their configuration from the deployed configuration service, which will have them become additional nodes with the deployed MSE for the development environment.
 
