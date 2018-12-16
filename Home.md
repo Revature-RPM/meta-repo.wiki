@@ -15,6 +15,6 @@ Serves as a REST-ful server-tier connection to the client-tier and the persisten
 
 [Project-service](https://github.com/1810-oct08-java-usf/project-service/wiki/Project-service) - Project microservice for the MSE supporting RPM
 
-# Central Repository
+# Central Configuration Repository
 
 [Configuration-repo](https://github.com/1810-oct08-java-usf/configuration-repo/wiki) - holds all microservice configuration files.
