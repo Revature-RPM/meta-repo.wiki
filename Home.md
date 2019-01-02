@@ -9,7 +9,7 @@ This microservice ecosystem (MSE) serves as a RESTful server-tier connection to 
 
 Regarding the data flow of this MSE, all requests are received by the gateway service, which leverages a service registry fetched from a discovery service. Using routes, found within a configuration file, to forward requests to the appropriate business service. The business service interacts with its own persistence tier (embedded DBs as of December 2018) and resolves the request, providing a response which is routed back to the original sender through the gateway service.
 
-The current (December 2018) security configurations of this MSE leverages the Spring Security framework. The gateway service has configuration to only permit authenticated users (those possessing a valid JWT token within an Authorization header) to the `project-service`. All requests are permitted to go to the `auth-service`, which has its own security configuration to protect sensitive endpoints, while still allowing access to login and registration endpoints. Please see the security configuration notes on the respective repositories for more information.
+The current (December 2018) security configurations of this MSE leverages the Spring Security framework. The gateway service has the configuration to only permit authenticated users (those possessing a valid JWT token within an Authorization header) to the `project-service`. All requests are permitted to go to the `auth-service`, which has its own security configuration to protect sensitive endpoints, while still allowing access to login and registration endpoints. Please see the security configuration notes on the respective repositories for more information.
 
 # Services
 
