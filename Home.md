@@ -5,7 +5,7 @@ The Revature Project Management (RPM) system is a web application that can be us
 This is repository is a meta-repository that can be used to pull all of the individual microservices used to support the [Angular UI](https://github.com/Revature-RPM/ng-ui/wiki) for the RPM system.
 
 # Objective
-This microservice ecosystem (MSE) serves as a RESTful server-tier connection to the client-tier and the persistence tier. This MSE is following a configuration-first pattern, which means that _all_ services retrieve their configuration from a deployed configuration service. For information on how to deploy this MSE locally, without relying on the deployed configuration service, please see [link name](link to go here).
+This microservice ecosystem (MSE) serves as a RESTful server-tier connection to the client-tier and the persistence tier. This MSE is following a configuration-first pattern, which means that _all_ services retrieve their configuration from a deployed configuration service. For information on how to deploy this MSE locally, without relying on the deployed configuration service, please see [Deploying Locally](https://github.com/Revature-RPM/meta-repo/wiki/Deploying-Locally).
 
 Regarding the data flow of this MSE, all requests are received by the gateway service, which leverages a service registry fetched from a discovery service. Using routes, found within a configuration file, to forward requests to the appropriate business service. The business service interacts with its own persistence tier (embedded DBs as of December 2018) and resolves the request, providing a response which is routed back to the original sender through the gateway service.
 
