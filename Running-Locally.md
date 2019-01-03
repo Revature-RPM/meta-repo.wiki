@@ -8,4 +8,6 @@ Configuration: 8888<br>
 Auth-service: 100001<br>
 Project-service: 100002<br>
 
-The location of the application.yml files are found at the [configuration-repo](https://github.com/Revature-RPM/configuration-repo).
+The location of the application.yml files is found at the [configuration-repo](https://github.com/Revature-RPM/configuration-repo).
+
+You will also need to configure the [Environment Variables](https://github.com/Revature-RPM/meta-repo/wiki/Getting-Started).
