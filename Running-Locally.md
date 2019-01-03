@@ -1,0 +1,3 @@
+The purpose of this page is to provide guidance on running RPM locally. Each microservice contains a bootstrap.yml file under /resources folder. There will be an application.yml file to be used to run locally. It is most notable that you must open each bootstrap.yml file and comment out the configurations of the bootstrap.yml in order for the application.yml file to work properly. 
+
+The location of the application.yml files are found at the [configuration-repo wiki](https://github.com/Revature-RPM/configuration-repo).

@@ -1,1 +1,0 @@
-[Enter property configurations here]
