@@ -2,7 +2,7 @@ The purpose of this page is to provide guidance on running RPM locally. Each mic
 
 Please ensure that the application.yml file has the correct port numbers for each microservice as such:
 
-Zuul: 8762
+Zuul: 8762<br>
 Eureka: 8761
 Configuration: 8888
 Auth-service: 100001
