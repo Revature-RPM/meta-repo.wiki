@@ -1,4 +1,3 @@
-# Deploying Locally
 ### Services
 Open git bash and clone the meta-repo into a new folder
 1. `git clone https://github.com/Revature-RPM/meta-repo`
