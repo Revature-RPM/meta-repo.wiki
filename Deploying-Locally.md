@@ -4,6 +4,8 @@
 This downloads `meta` NPM package and allows you to execute `meta` commands.
 (only do this if you don't have meta installed on your system)
 
+For more information on `meta`, [CLICK HERE](https://www.npmjs.com/package/meta)
+
 ### Services
 Open git bash and clone the meta-repo into a new folder
 1. `git clone https://github.com/Revature-RPM/meta-repo`
