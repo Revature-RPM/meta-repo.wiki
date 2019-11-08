@@ -1,5 +1,5 @@
 ## About   
-Using Visual Studio Code instead of Spring Tool Suite requires set-up and general knowledge of VS Code. The assumption is that you have already set up VS Code for developing Java applications already. If not, please ask Wezley Singleton for access to the _Visual Studio Set-Up_ google documentation. This page will go over setting up VS Code to be able to run instances of all services, handling the formatting of code, and general do's and don'ts.
+Using Visual Studio Code instead of Spring Tool Suite requires set-up and general knowledge of VS Code. The assumption is that you have already set up VS Code for developing Java applications already. If not, please use this [documentation](https://docs.google.com/document/d/17d3iz1rDiqKd_4MQMn15eY6GoqMMxXY3QLgPTQl4NZU/edit?usp=sharing). This page will go over setting up VS Code to be able to run instances of all services, handling the formatting of code, and general do's and don'ts.
 
 ## Extensions
   There is a list of extensions that will **NEED** to be installed in order to run the application. I will list each extension based on the tech-stack that depends on it.
