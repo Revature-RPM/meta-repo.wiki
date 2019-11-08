@@ -2,3 +2,4 @@
 * [[Getting Started|Getting Started]]
 * [[Running Locally|Running Locally]]
 * [[Deploying Locally|Deploying Locally]]
+* [[Visual Studio Code|Visual Studio Code]]
