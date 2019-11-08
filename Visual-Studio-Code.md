@@ -10,7 +10,7 @@ There is a list of extensions that will **NEED** to be installed in order to run
 
 ### Microservices/Java
 * SonarLint
-* Spring Boot Dashboard
+* Spring Boot Extension Pack
 * Trigger Task On Save
 
 ## Boot-Up
@@ -58,3 +58,8 @@ The task, by itself, can not be automatically and must be executed in some way. 
 This will run the task whenever saving a java file. 
 # Helpful links
 ## [Task.json](https://code.visualstudio.com/docs/editor/tasks#_background-watching-tasks)
+## [Bootstrap 4 Extension](https://marketplace.visualstudio.com/items?itemName=thekalinga.bootstrap4-vscode)
+## [Angular Essentials](https://marketplace.visualstudio.com/items?itemName=johnpapa.angular-essentials)
+## [SonarLint](https://marketplace.visualstudio.com/items?itemName=SonarSource.sonarlint-vscode)
+## [Spring Boot Extension Pack](https://marketplace.visualstudio.com/items?itemName=Pivotal.vscode-boot-dev-pack)
+## [Trigger Task On Save](https://marketplace.visualstudio.com/items?itemName=Gruntfuggly.triggertaskonsave)
