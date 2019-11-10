@@ -1,5 +1,7 @@
 * [[Home|Home]]
 * [[Getting Started|Getting Started]]
+* [[Configuring Git|Configuring Git]]
+* [[Using the Google Style Formatter|Using the Google Style Formatter]]
 * [[Running Locally|Running Locally]]
 * [[Deploying Locally|Deploying Locally]]
 * [[Visual Studio Code|Visual Studio Code]]
