@@ -1,6 +1,6 @@
 # How to Use the JAR File
 
-After writing some code, run `google-style-formatter --replace /path/to/file`, where `/path/to/file` is the relative path to the file to format. The formatter does not understand * unless it's pointed to a directory with Java files in it. For exmaple, `google-style-formatter --replace src/main/java/com/revature/rpm/services/*` would successfully format all Java files in that directory. The `--replace` flag is used to tell the formatter to write any changes it makes to the file. If this is omitted, the default behavior is to output the changes to the console without altering the file itself. Enter `google-style-formatter --help` for more options.
+After writing some code, run `google-style-formatter --replace /path/to/file`, from Git Bash where `/path/to/file` is the relative path to the file to format. The formatter does not understand * unless it's pointed to a directory with Java files in it. For exmaple, `google-style-formatter --replace src/main/java/com/revature/rpm/services/*` would successfully format all Java files in that directory. The `--replace` flag is used to tell the formatter to write any changes it makes to the file. If this is omitted, the default behavior is to output the changes to the console without altering the file itself. Enter `google-style-formatter --help` for more options.
 
 # Using the JAR over the Eclipse Plugin
 
