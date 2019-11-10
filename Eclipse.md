@@ -1,1 +1,0 @@
-## Adding the Google Style Formatter Eclipse Plugin
