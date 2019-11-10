@@ -13,4 +13,4 @@ All Java files in every service should comply with [Google's Java Style Guide](h
 4. Run `source ~/.bash_profile`
 5. Test by running `google-style-formatter --help`. An explanation of the different flags (options) provided by the formatter should appear.
 
-**NOTE:** The script targets the expected default shell used by the target OS. For OSX/MacOS users, step four will be the same as above. But for Linux and FreeBSD users, the command will be `source ~/.bashrc` and `source ~/.tcshrc`, respectively.
+**NOTE:** `env-config.sh` targets the expected default shell used by the target OS. For OSX/MacOS users, step four will be the same as above. But for Linux and FreeBSD users, the command will be `source ~/.bashrc` and `source ~/.tcshrc`, respectively.
