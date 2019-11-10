@@ -8,4 +8,4 @@ After writing some code, run `google-style-formatter --replace /path/to/file`, f
 
 It is recommended that the independent JAR be used instead of the Eclipse plugin for formatting files. For those using Visual Studio Code, this does not apply (see [Visual Studio Code](https://github.com/Revature-RPM/meta-repo/wiki/Visual-Studio-Code)) for more information. The JAR is preferred because the Eclipse plugin currently lags behind the JAR by a minor release at the time of this writing (11/10/2019). As a result, it misses some formatting that is corrected by the standalone JAR.
 
-Regardless of using the JAR or the plugin, there is some formatting that cannot be automated and requires the developer manually correct. These include adding K&R curly braces if they are missing from any code blocks and adding Java docs to every method.
+Regardless of using the JAR or the plugin, there is some formatting that cannot be automated and requires the developer manually correct. These include adding braces to conform with the "one true brace style" if they are missing and adding Java docs to every method.
