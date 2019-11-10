@@ -32,6 +32,6 @@ For information on `meta`, visit the [NPM website](https://www.npmjs.com/package
 12. In the Boot Dashboard, Spin up the microservices in the order below:
 > `config-service` > `eureka-service` > `zuul-service` > `auth-service` > `project-service`
 
-13. End
-
 **NOTE:** The current implementation does not require the `config-service`, the other services are configured to pull from an instance of the `config-service` running on a remote elastic beanstalk instance. However, the local `config-service` will still be needed if the remote instance goes down. If a local instance is needed, the uri in the `src/main/resources/bootstrap.yml` of each of the other ervices must be changed to point to `http://localhost:8888`.
+
+**_Please read the other wiki pages before altering any code. They contain important configuration information that should be applied to all repos contained herein._**
