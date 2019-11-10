@@ -35,8 +35,3 @@ For information on `meta`, visit the [NPM website](https://www.npmjs.com/package
 13. End
 
 **NOTE:** The current implementation does not require the `config-service`, the other services are configured to pull from an instance of the `config-service` running on a remote elastic beanstalk instance. However, the local `config-service` will still be needed if the remote instance goes down. If a local instance is needed, the uri in the `src/main/resources/bootstrap.yml` of each of the other ervices must be changed to point to `http://localhost:8888`.
-
-## Git overview
-For traversing the services in Git use the commands such as: `git checkout -b <branch-name>`, `git pull`, and `git push`.
-
-Avoid using commands like `meta git add`, `meta git commit`, or `meta git push` as it is rarely following good Gitflow practices to have multiple commits you'd like to make all at once across multiple repositories within a single MSE.
